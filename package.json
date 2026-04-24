@@ -1,6 +1,6 @@
 {
   "name": "@duyld/tsudo",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "A temporary sudo proxy for AI agents that uses short-lived tokens instead of exposing the real sudo password.",
   "type": "module",
   "homepage": "https://github.com/duylddev/tsudo#readme",
