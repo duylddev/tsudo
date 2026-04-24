@@ -1,0 +1,46 @@
+{
+  "name": "@duyld/tsudo",
+  "version": "0.1.0",
+  "description": "A temporary sudo proxy for AI agents that uses short-lived tokens instead of exposing the real sudo password.",
+  "type": "module",
+  "homepage": "https://github.com/duylddev/tsudo#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/duylddev/tsudo.git"
+  },
+  "bugs": {
+    "url": "https://github.com/duylddev/tsudo/issues"
+  },
+  "bin": {
+    "tsudo": "dist/cli.js"
+  },
+  "files": [
+    "dist",
+    "skills",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "rm -rf dist && tsc",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "lint": "tsc --noEmit",
+    "prepublishOnly": "npm run typecheck && npm test && npm run build"
+  },
+  "keywords": [
+    "sudo",
+    "ai-agent",
+    "claude-code",
+    "skills"
+  ],
+  "author": "duylddev",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "@types/node": "^20.17.30",
+    "typescript": "^5.8.3",
+    "vitest": "^3.1.1"
+  }
+}
