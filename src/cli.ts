@@ -148,10 +148,11 @@ async function promptHidden(prompt: string): Promise<string> {
   }) as typeof output.write;
 
   try {
+    originalWrite(prompt);
     mutableOutput.muted = true;
-    const answer = await rl.question(prompt);
+    const answer = await rl.question("");
     mutableOutput.muted = false;
-    output.write("\n");
+    originalWrite("\n");
     return answer;
   } finally {
     mutableOutput.write = originalWrite as typeof output.write;
